@@ -1,0 +1,45 @@
+/* umumiy reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Chap menu */
+.sidebar {
+  position: fixed;       /* doim chapda qoladi */
+  width: 220px;
+  height: 100%;
+  background: #2c3e50;
+  padding-top: 20px;
+  color: #fff;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li a {
+  display: block;
+  padding: 12px 20px;
+  color: #bdc3c7;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.sidebar ul li a:hover {
+  background: #34495e;
+  color: #fff;
+}
+
+/* Asosiy kontentni meni o'ngiga surish */
+.main-content {
+  margin-left: 220px; /* sidebar width bilan teng */
+  padding: 20px;
+}
