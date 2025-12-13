@@ -1,12 +1,11 @@
-/* umumiy reset */
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
 }
 
-/* Chap menu */
 .sidebar {
-  position: fixed;       /* doim chapda qoladi */
+  position: fixed;       
   width: 220px;
   height: 100%;
   background: #2c3e50;
@@ -38,9 +37,8 @@ body {
   color: #fff;
 }
 
-/* Asosiy kontentni meni o'ngiga surish */
 .main-content {
-  margin-left: 220px; /* sidebar width bilan teng */
+  margin-left: 220px; 
   padding: 20px;
 }
 
@@ -139,7 +137,6 @@ body {
     }
 }
 
-/* Yangi qo'shilgan sidebar va layout */
 body {
     display: flex;
     margin: 0;

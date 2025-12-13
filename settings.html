@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="uz">
 <head>
   <meta charset="UTF-8" />
@@ -23,5 +23,53 @@
     <p>Bu yerga sahifa kontenti tushadi...</p>
   </div>
 
+</body>
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="./css/main.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2><i class="fas fa-code"></i> DevBlog</h2>
+    <p class="subtitle">JSON Explorer</p>
+    
+    <div class="sidebar-section">
+      <h3><i class="fas fa-users"></i> Users</h3>
+      <p class="user-count">10 members</p>
+    </div>
+    
+    <ul>
+      <li><a href="/index.html"><i class="fas fa-rss"></i>Menu</a></li>
+      <li><a href="/settings.html"><i class="fas fa-images"></i> Albums</a></li>
+      <li><a href="/users.html" class="active"><i class="fas fa-users"></i> Users</a></li>
+      <li><a href="/index.html"><i class="fas fa-sign-out-alt"></i> Chiqish</a></li>
+    </ul>
+  </div>
+
+  <div class="main-content">
+    <header class="header" id="header">
+      <h1>Album</h1>
+      <p>Pictures</p>
+    </header>
+       
+    <div class="content">
+      <div class="section-content">
+        <div id="card"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/settings.js"></script>
 </body>
 </html>
